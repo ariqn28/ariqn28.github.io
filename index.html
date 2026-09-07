@@ -1,50 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Ariqn28 - Full Stack Developer | Portfolio & Professional Profile">
     <meta name="keywords" content="Full Stack Developer, Laravel, Vue.js, Web Development, Portfolio">
     <meta name="author" content="Ariqn28">
-    
+
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ariqn28.github.io/">
     <meta property="og:title" content="Ariq Naufal Syachroni | Full Stack Developer">
-    <meta property="og:description" content="Professional Portfolio of Ariq Naufal Syachroni. Specialized in Laravel & Vue.js.">
+    <meta property="og:description"
+        content="Professional Portfolio of Ariq Naufal Syachroni. Specialized in Laravel & Vue.js.">
     <meta property="og:image" content="https://ariqn28.github.io/images/ariq-profile-4x6.jpeg">
 
     <title>Ariq Naufal Syachroni | Full Stack Developer </title>
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 
     <link rel="stylesheet" href="styles.css?v=1.34">
-    <link rel="stylesheet" href="css/iconic/css/iconmonstr-iconic-font.css"> <!-- Fallback ikon lokal (tanpa assets/) -->
+    <link rel="stylesheet" href="css/iconic/css/iconmonstr-iconic-font.css">
+    <!-- Fallback ikon lokal (tanpa assets/) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Google Fonts dimuat via @font-face di styles.css -->
-    </head>
+</head>
+
 <body>
     <!-- NAVBAR -->
     <nav class="navbar">
-    <div class="container">
-        <a href="#home" class="logo">
-            <i class="fas fa-code"></i>
-            Ariq Naufal Syachroni
-        </a>
+        <div class="container">
+            <a href="#home" class="logo">
+                <i class="fas fa-code"></i>
+                Ariq Naufal Syachroni
+            </a>
 
-        <ul class="nav-menu" id="navMenu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li>
-                <a href="cv.html" class="cv-btn">
-                    <i class="fa-solid fa-file-alt"></i> CV
-                </a>
-            </li>
-        </ul>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="cv.html" class="cv-btn">
+                        <i class="fa-solid fa-file-alt"></i> CV
+                    </a>
+                </li>
+            </ul>
 
             <button class="hamburger" aria-label="Toggle navigation" aria-controls="navMenu">
                 <span></span>
@@ -54,508 +58,624 @@
         </div>
     </nav>
     <main>
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-        
-        <div class="container">
-            <div class="hero-content reveal">
-                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Ariq Naufal Syachroni</span></h1>
-                <p class="hero-subtitle">Full Stack Developer & Data Analyst</p>
-                <p class="hero-description">
-                    Crafting elegant solutions through full-stack development. Specialized in Laravel & Vue.js with a passion for building scalable web applications and beautiful user experiences.
-                </p>
-                
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fa-solid fa-code"></i> View My Work
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <i class="fa-solid fa-envelope"></i> Get In Touch
-                    </a>
-                </div>
-                <div class="hero-buttons hero-buttons-secondary">
-                    <a href="cv.html" class="btn btn-primary"> <!-- Mengubah ke btn-primary agar lebih menonjol -->
-                        <i class="fa-solid fa-file-alt"></i> Lihat CV
-                    </a>
-                    <a href="portfolio-dokumen.html" class="btn btn-primary"> <!-- Mengubah ke btn-primary agar lebih menonjol -->
-                        <i class="fa-solid fa-download"></i> Versi PDF
-                    </a>
-                </div>
-                
-                <div class="hero-stats">
-                    <div class="stat">
-                        <div class="stat-number">2025</div>
-                        <div class="stat-label">Graduated</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">10+</div>
-                        <div class="stat-label">Projects Published</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">100%</div>
-                        <div class="stat-label">Commitment</div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="hero-visual reveal">
-                <div class="hero-img-wrapper">
-                    <img src="images/ARIQ NAUFAL SYACHRONI 4x6.jpg.jpeg" alt="Ariq Naufal Syachroni" class="hero-img-main" width="320" height="320" fetchpriority="high"
-                         onerror="this.onerror=null;this.src='images/placeholder-profile.webp'">
-                </div>
-                
-                <div class="floating-card">
-                    <i class="fas fa-code"></i>
-                    <div>
-                        <div style="font-weight: 600;">Tech Stack</div>
-                        <div style="font-size: 0.8rem; color: var(--text-light);">Laravel • Vue.js • MySQL</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
 
-    <!-- ABOUT SECTION -->
-    <section class="about" id="about">
-        <div class="container">
-            <h2 class="section-title reveal">About Me</h2>
-            <p class="section-subtitle">Get to know more about me and my professional journey</p>
-            
-            <div class="about-content">
-                <div class="about-text reveal">
-                    <p class="about-intro">
-                        Lulusan S1 Sistem Informasi dengan fokus pada pengembangan aplikasi web sebagai Full Stack Developer. Berpengalaman membangun aplikasi menggunakan Laravel untuk backend dan Vue.js/Nuxt.js untuk frontend, termasuk pembuatan REST API, autentikasi, dan integrasi sistem.
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Ariq Naufal Syachroni</span></h1>
+                    <p class="hero-subtitle">Full Stack Developer & Data Analyst</p>
+                    <p class="hero-description">
+                        Crafting elegant solutions through full-stack development. Specialized in Laravel & Vue.js with
+                        a passion for building scalable web applications and beautiful user experiences.
                     </p>
-                    
-                    <div class="about-highlights">
-                        <div class="highlight-item reveal">
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-code"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+                    <div class="hero-buttons hero-buttons-secondary">
+                        <a href="cv.html" class="btn btn-primary"> <!-- Mengubah ke btn-primary agar lebih menonjol -->
+                            <i class="fa-solid fa-file-alt"></i> Lihat CV
+                        </a>
+                        <a href="portfolio-dokumen.html" class="btn btn-primary">
+                            <!-- Mengubah ke btn-primary agar lebih menonjol -->
+                            <i class="fa-solid fa-download"></i> Versi PDF
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">2025</div>
+                            <div class="stat-label">Graduated</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Projects Published</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Commitment</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-img-wrapper">
+                        <img src="images/ARIQ NAUFAL SYACHRONI 4x6.jpg.jpeg" alt="Ariq Naufal Syachroni"
+                            class="hero-img-main" width="320" height="320" fetchpriority="high"
+                            onerror="this.onerror=null;this.src='images/placeholder-profile.webp'">
+                    </div>
+
+                    <div class="floating-card">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <div style="font-weight: 600;">Tech Stack</div>
+                            <div style="font-size: 0.8rem; color: var(--text-light);">Laravel • Vue.js • MySQL</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <p class="section-subtitle">Get to know more about me and my professional journey</p>
+
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p class="about-intro">
+                            Lulusan S1 Sistem Informasi dengan fokus pada pengembangan aplikasi web sebagai Full Stack
+                            Developer. Berpengalaman membangun aplikasi menggunakan Laravel untuk backend dan
+                            Vue.js/Nuxt.js untuk frontend, termasuk pembuatan REST API, autentikasi, dan integrasi
+                            sistem.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item reveal">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Education</h4>
+                                    <p>S1 Sistem Informasi - Graduated 2025</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item reveal">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>Specialization</h4>
+                                    <p>Full Stack Web Development</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item reveal">
+                                <i class="fas fa-briefcase"></i>
+                                <div>
+                                    <h4>Experience</h4>
+                                    <p>3+ Years in Web Development</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item reveal">
+                                <i class="fas fa-star"></i>
+                                <div>
+                                    <h4>Passion</h4>
+                                    <p>Building scalable & beautiful apps</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="about-detail">
+                            Terbiasa memanfaatkan AI tools untuk meningkatkan produktivitas pengembangan. Memiliki
+                            pemahaman dalam pengelolaan database, keamanan aplikasi, serta perancangan sistem
+                            menggunakan UML dan ERD. Mampu bekerja secara mandiri maupun dalam tim, dengan kemampuan
+                            problem solving dan komunikasi yang baik.
+                        </p>
+                    </div>
+
+                    <div class="about-image reveal">
+                        <div class="image-container">
+                            <img src="images/ARIQ NAUFAL SYACHRONI 4x6.jpg.jpeg" alt="Ariq Naufal Syachroni" width="280"
+                                height="420" loading="lazy"
+                                onerror="this.onerror=null;this.src='images/placeholder-4x6.webp'">
+                            <div class="tech-icon tech-1" title="Backend">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <div class="tech-icon tech-2" title="Frontend">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="tech-icon tech-3" title="Database">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2 class="section-title reveal">Technical Skills</h2>
+                <div class="skills-container">
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Laravel</span>
+                            <span class="skill-tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Vue.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <h2 class="section-title reveal">Professional Experience</h2>
+                <p class="section-subtitle">My journey through internships and professional roles</p>
+                <div class="experience-timeline">
+                    <!-- Experience 0: Programmer - PT. Jenius Lintas Nusantara -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Programmer</h3>
+                                <p class="experience-organization">PT. Jenius Lintas Nusantara</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> April 2026 – Sekarang</p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Mengembangkan Sistem Informasi RT/RW berbasis Laravel.</li>
+                                <li>Membuat fitur pengajuan surat oleh warga.</li>
+                                <li>Membuat proses verifikasi RT dan persetujuan RW.</li>
+                                <li>Membuat surat dan fitur pengunduhan dokumen.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 1: Staff Admin Gudang -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Staff Admin Gudang</h3>
+                                <p class="experience-organization">CV. Citra Wulan</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> Juni 2026 – Agustus 2026</p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Mengelola administrasi keluar-masuk barang APAR dan hydrant.</li>
+                                <li>Menginput serta memperbarui data stok barang.</li>
+                                <li>Melakukan stock opname dan memastikan akurasi persediaan.</li>
+                                <li>Menyiapkan dokumen pengiriman dan laporan stok.</li>
+                                <li>Berkoordinasi dengan tim operasional terkait kebutuhan barang.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2: IT Support & Junior Data Analyst -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>IT Support & Junior Data Analyst</h3>
+                                <p class="experience-organization">Program Studi Sistem Informasi, Institut Digital
+                                    Ekonomi LPKIA</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> Maret 2025 – Mei 2025</p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Memproses dan menganalisis data menggunakan Python dan Microsoft Excel untuk
+                                    menghasilkan wawasan bisnis.</li>
+                                <li>Melakukan pembersihan data, validasi, dan pemrosesan kumpulan data untuk memastikan
+                                    akurasi dan kesiapan untuk analisis.</li>
+                                <li>Menyiapkan laporan dan visualisasi data untuk mendukung pengambilan keputusan.</li>
+                                <li>Mendukung pengembangan dan pemeliharaan aplikasi internal yang dibangun dengan
+                                    Laravel.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3: Staff Finishing -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Staff Finishing</h3>
+                                <p class="experience-organization">CV. Citra Wulan</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> –</p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Melakukan finishing APAR, termasuk pemasangan nozzle dan pengecekan fisik produk.
+                                </li>
+                                <li>Membantu perakitan, pengemasan, dan pengecekan kelengkapan APAR.</li>
+                                <li>Melakukan penataan, pemindahan, loading, dan unloading barang di gudang.</li>
+                                <li>Membantu pengiriman tabung APAR ke lokasi lapangan serta menjaga kerapian dan
+                                    keselamatan kerja.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 4: UPT Metrologi Legal -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Staf Pendukung</h3>
+                                <p class="experience-organization">UPT Metrologi Legal Kota Bandung</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> Agustus 2023 – Agustus 2023
+                                </p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Mengelola data pendaftaran SPBU melalui aplikasi berbasis Laravel, termasuk proses
+                                    entri data, verifikasi, dan validasi.</li>
+                                <li>Mengembangkan dan memelihara fitur pada aplikasi web Laravel, termasuk perbaikan bug
+                                    serta penyesuaian alur kerja (workflow) sistem.</li>
+                                <li>Mengelola database menggunakan SQL Server/MySQL untuk kebutuhan pemrosesan data,
+                                    query, dan pembuatan laporan dalam aplikasi Laravel.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3: UPT Balai Dinas Industri -->
+                    <div class="experience-card reveal">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Multimedia & IT Support</h3>
+                                <p class="experience-organization">UPT Balai Dinas Industri Kota Bandung</p>
+                                <p class="experience-date"><i class="fas fa-calendar"></i> Oktober 2019 – Desember 2019
+                                </p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Merancang konten visual seperti poster, spanduk, dan materi publikasi digital.</li>
+                                <li>Mengelola dokumentasi acara, termasuk perekaman foto dan video, dan melakukan
+                                    pengeditan menggunakan perangkat lunak multimedia.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section class="education" id="education">
+            <div class="container">
+                <h2 class="section-title reveal">Education</h2>
+                <div class="education-timeline">
+                    <div class="education-card reveal">
+                        <div class="education-icon">
                             <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>S1 Sistem Informasi - Graduated 2025</p>
+                        </div>
+                        <div class="education-content">
+                            <h3>Sarjana Sistem Informasi</h3>
+                            <p class="education-institution">Institut Digital Ekonomi LPKIA</p>
+                            <p class="education-year"><i class="fas fa-calendar-alt"></i> Graduated pada tahun 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME / CV SECTION -->
+        <section class="projects" id="resume">
+            <div class="container">
+                <h2 class="section-title reveal">Resume & CV Highlights</h2>
+                <p class="section-subtitle">Ringkasan CV yang sudah dikirimkan, ditampilkan langsung di portfolio</p>
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <h3>Profil Singkat</h3>
+                        <p>Fresh Graduate Sarjana Sistem Informasi dengan kompetensi dalam pengembangan aplikasi web dan
+                            mobile, implementasi sistem, serta pengelolaan database. Berpengalaman menggunakan Flutter,
+                            Laravel, PHP, JavaScript, MySQL, PostgreSQL, dan Python dalam pengembangan, analisis data,
+                            serta integrasi REST API.</p>
+                    </article>
+                    <article class="project-card reveal">
+                        <h3>Pendidikan & Sertifikasi</h3>
+                        <p><strong>Sarjana Sistem Informasi</strong> — Institut Digital Ekonomi LPKIA (Graduated
+                            2025)<br><br>Sertifikasi: Penilaian & Pengujian Keamanan dan Operasi Keamanan, Dasar-dasar
+                            Keamanan Siber, Pemrograman Java, IT Essentials PC Hardware & Software.</p>
+                    </article>
+                    <article class="project-card reveal">
+                        <h3>Pengalaman Utama</h3>
+                        <p>IT Support & Junior Data Analyst di Program Studi Sistem Informasi LPKIA, Staf Pendukung di
+                            UPT Metrologi Legal Kota Bandung, dan Multimedia & IT Support di UPT Balai Dinas Industri
+                            Kota Bandung.</p>
+                    </article>
+                    <article class="project-card reveal">
+                        <h3>Keahlian</h3>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Laravel</span>
+                            <span>PHP</span>
+                            <span>JavaScript</span>
+                            <span>Vue.js</span>
+                            <span>Nuxt.js</span>
+                            <span>MySQL</span>
+                            <span>PostgreSQL</span>
+                            <span>Python</span>
+                            <span>Git</span>
+                            <span>Figma</span>
+                            <span>UML</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="view-more">
+                    <p>CV lengkap tersedia dalam halaman terpisah.</p>
+                    <a href="cv.html" class="github-link"><i class="fas fa-file-alt"></i> Lihat CV Lengkap</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Projects</h2>
+                <p class="section-subtitle">A collection of my recent web development work</p>
+                <div class="projects-grid">
+                    <!-- Project 1: RT-RW -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ariqn28/RT-RW" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
                             </div>
                         </div>
-                        <div class="highlight-item reveal">
-                            <i class="fas fa-code"></i>
-                            <div>
-                                <h4>Specialization</h4>
-                                <p>Full Stack Web Development</p>
+                        <h3>RT-RW Management System</h3>
+                        <p>Sistem manajemen lingkungan untuk administrasi RT/RW. Mengelola data warga, rapat, dan
+                            kegiatan warga dengan fitur lengkap.</p>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Marketplace App -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ariqn28/markeplace-app" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
                             </div>
                         </div>
-                        <div class="highlight-item reveal">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Experience</h4>
-                                <p>3+ Years in Web Development</p>
+                        <h3>Marketplace App</h3>
+                        <p>Aplikasi marketplace lengkap yang dibangun dengan Laravel dan Blade engine untuk pengalaman
+                            jual beli yang mulus.</p>
+                        <div class="project-tech">
+                            <span>Blade</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Pengajuan SPBU -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ariqn28/Pengajuan_spbu" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/ariqn28/Pengajuan_spbu#readme" target="_blank"
+                                    class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
                             </div>
                         </div>
-                        <div class="highlight-item reveal">
-                            <i class="fas fa-star"></i>
+                        <h3>Pengajuan SPBU</h3>
+                        <p>Aplikasi pengajuan SPBU berbasis Laravel untuk user dan admin, termasuk upload dokumen,
+                            manajemen status, dan persetujuan pengajuan.</p>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: MBG Smart Delivery -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ariqn28/MBG" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>MBG Smart Delivery</h3>
+                        <p>Aplikasi sistem manajemen logistik dan pengiriman makanan untuk Badan Gizi Nasional, dengan
+                            dashboard multi-role, tracking pengiriman, dan laporan real-time.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Riverpod</span>
+                            <span>Dio</span>
+                            <span>Freezed</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title reveal">Client Feedback</h2>
+                <p class="section-subtitle">Apa yang mereka katakan tentang bekerja sama dengan saya</p>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card reveal">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">“Ariq sangat profesional dalam mengembangkan sistem RT-RW kami.
+                            Hasilnya sangat rapi, mudah digunakan, dan dia sangat responsif terhadap masukan kami.”</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Bapak Ahmad</h4>
+                                <p>Ketua RW 05 Bandung</p>
+                            </div>
+                            <span class="testimonial-email">ahmad.rw05@email.com</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card reveal">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">“Kemampuannya dalam Laravel dan Vue.js benar-benar membantu
+                            mempercepat project marketplace kami. Sangat direkomendasikan untuk pengembangan web
+                            kompleks.”</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Wijaya</h4>
+                                <p>Product Manager</p>
+                            </div>
+                            <span class="testimonial-email">sarah.wijaya@example.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly hello</p>
+                <div class="contact-content">
+                    <div class="contact-info reveal">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
                             <div>
-                                <h4>Passion</h4>
-                                <p>Building scalable & beautiful apps</p>
+                                <h4>Email</h4>
+                                <p><a href="mailto:ariqnaufalsyachroni57@gmail.com"
+                                        style="color: var(--accent); text-decoration: none;">ariqnaufalsyachroni57@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>085723708820</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bandung, Indonesia</p>
                             </div>
                         </div>
                     </div>
-                    
-                    <p class="about-detail">
-                        Terbiasa memanfaatkan AI tools untuk meningkatkan produktivitas pengembangan. Memiliki pemahaman dalam pengelolaan database, keamanan aplikasi, serta perancangan sistem menggunakan UML dan ERD. Mampu bekerja secara mandiri maupun dalam tim, dengan kemampuan problem solving dan komunikasi yang baik.
-                    </p>
-                </div>
-                
-                <div class="about-image reveal">
-                    <div class="image-container">
-                        <img src="images/ARIQ NAUFAL SYACHRONI 4x6.jpg.jpeg" alt="Ariq Naufal Syachroni" width="280" height="420" loading="lazy" onerror="this.onerror=null;this.src='images/placeholder-4x6.webp'">
-                        <div class="tech-icon tech-1" title="Backend">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <div class="tech-icon tech-2" title="Frontend">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <div class="tech-icon tech-3" title="Database">
-                            <i class="fas fa-database"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- SKILLS SECTION -->
-    <section class="skills" id="skills">
-        <div class="container">
-            <h2 class="section-title reveal">Technical Skills</h2>
-            <div class="skills-container">
-                <div class="skill-category reveal">
-                    <h3><i class="fas fa-server"></i> Backend</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">Laravel</span>
-                        <span class="skill-tag">REST API</span>
-                    </div>
-                </div>
-                <div class="skill-category reveal">
-                    <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Vue.js</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE SECTION -->
-    <section class="experience" id="experience">
-        <div class="container">
-            <h2 class="section-title reveal">Professional Experience</h2>
-            <p class="section-subtitle">My journey through internships and professional roles</p>
-            <div class="experience-timeline">
-                <!-- Experience 1: IT Support & Junior Data Analyst -->
-                <div class="experience-card reveal">
-                    <div class="experience-header">
-                        <div class="experience-icon">
-                            <i class="fas fa-briefcase"></i>
+                    <form id="contactForm" class="contact-form reveal">
+                        <h3 style="color: var(--primary); margin-bottom: 0.25rem;">Leave a Comment</h3>
+                        <p style="color: var(--text-light); margin-bottom: 1rem;">Tinggalkan pesan atau pertanyaan untuk
+                            saya.</p>
+                        <div class="form-group contact-label-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
                         </div>
-                        <div class="experience-content">
-                            <h3>IT Support & Junior Data Analyst</h3>
-                            <p class="experience-organization">Program Studi Sistem Informasi, Institut Digital Ekonomi LPKIA</p>
-                            <p class="experience-date"><i class="fas fa-calendar"></i> Maret 2025 – Mei 2025</p>
+                        <div class="form-group contact-label-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
                         </div>
-                    </div>
-                    <div class="experience-details">
-                        <ul>
-                            <li>Memproses dan menganalisis data menggunakan Python dan Microsoft Excel untuk menghasilkan wawasan bisnis.</li>
-                            <li>Melakukan pembersihan data, validasi, dan pemrosesan kumpulan data untuk memastikan akurasi dan kesiapan untuk analisis.</li>
-                            <li>Menyiapkan laporan dan visualisasi data untuk mendukung pengambilan keputusan.</li>
-                            <li>Mendukung pengembangan dan pemeliharaan aplikasi internal yang dibangun dengan Laravel.</li>
-                        </ul>
-                    </div>
+                        <div class="form-group contact-label-group">
+                            <label for="message">Comment</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your comment here..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
                 </div>
 
-                <!-- Experience 2: UPT Metrologi Legal -->
-                <div class="experience-card reveal">
-                    <div class="experience-header">
-                        <div class="experience-icon">
-                            <i class="fas fa-briefcase"></i>
-                        </div>
-                        <div class="experience-content">
-                            <h3>Staf Pendukung</h3>
-                            <p class="experience-organization">UPT Metrologi Legal Kota Bandung</p>
-                            <p class="experience-date"><i class="fas fa-calendar"></i> Agustus 2023 – Agustus 2023</p>
-                        </div>
-                    </div>
-                    <div class="experience-details">
-                        <ul>
-                            <li>Mengelola data pendaftaran SPBU melalui aplikasi berbasis Laravel, termasuk proses entri data, verifikasi, dan validasi.</li>
-                            <li>Mengembangkan dan memelihara fitur pada aplikasi web Laravel, termasuk perbaikan bug serta penyesuaian alur kerja (workflow) sistem.</li>
-                            <li>Mengelola database menggunakan SQL Server/MySQL untuk kebutuhan pemrosesan data, query, dan pembuatan laporan dalam aplikasi Laravel.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Experience 3: UPT Balai Dinas Industri -->
-                <div class="experience-card reveal">
-                    <div class="experience-header">
-                        <div class="experience-icon">
-                            <i class="fas fa-briefcase"></i>
-                        </div>
-                        <div class="experience-content">
-                            <h3>Multimedia & IT Support</h3>
-                            <p class="experience-organization">UPT Balai Dinas Industri Kota Bandung</p>
-                            <p class="experience-date"><i class="fas fa-calendar"></i> Oktober 2019 – Desember 2019</p>
-                        </div>
-                    </div>
-                    <div class="experience-details">
-                        <ul>
-                            <li>Merancang konten visual seperti poster, spanduk, dan materi publikasi digital.</li>
-                            <li>Mengelola dokumentasi acara, termasuk perekaman foto dan video, dan melakukan pengeditan menggunakan perangkat lunak multimedia.</li>
-                        </ul>
+                <!-- Social Links -->
+                <div class="social-links">
+                    <h3>Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/ariqn28" target="_blank" rel="noopener noreferrer" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ariq-naufal-syachroni-671b892b8" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.facebook.com/riqqyourbae" target="_blank" rel="noopener noreferrer"
+                            title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/riqqfals_" target="_blank" rel="noopener noreferrer"
+                            title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:ariqnaufalsyachroni57@gmail.com" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- EDUCATION SECTION -->
-    <section class="education" id="education">
-        <div class="container">
-            <h2 class="section-title reveal">Education</h2>
-            <div class="education-timeline">
-                <div class="education-card reveal">
-                    <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3>Sarjana Sistem Informasi</h3>
-                        <p class="education-institution">Institut Digital Ekonomi LPKIA</p>
-                        <p class="education-year"><i class="fas fa-calendar-alt"></i> Graduated pada tahun 2025</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RESUME / CV SECTION -->
-    <section class="projects" id="resume">
-        <div class="container">
-            <h2 class="section-title reveal">Resume & CV Highlights</h2>
-            <p class="section-subtitle">Ringkasan CV yang sudah dikirimkan, ditampilkan langsung di portfolio</p>
-            <div class="projects-grid">
-                <article class="project-card reveal">
-                    <h3>Profil Singkat</h3>
-                    <p>Fresh Graduate Sarjana Sistem Informasi dengan kompetensi dalam pengembangan aplikasi web dan mobile, implementasi sistem, serta pengelolaan database. Berpengalaman menggunakan Flutter, Laravel, PHP, JavaScript, MySQL, PostgreSQL, dan Python dalam pengembangan, analisis data, serta integrasi REST API.</p>
-                </article>
-                <article class="project-card reveal">
-                    <h3>Pendidikan & Sertifikasi</h3>
-                    <p><strong>Sarjana Sistem Informasi</strong> — Institut Digital Ekonomi LPKIA (Graduated 2025)<br><br>Sertifikasi: Penilaian & Pengujian Keamanan dan Operasi Keamanan, Dasar-dasar Keamanan Siber, Pemrograman Java, IT Essentials PC Hardware & Software.</p>
-                </article>
-                <article class="project-card reveal">
-                    <h3>Pengalaman Utama</h3>
-                    <p>IT Support & Junior Data Analyst di Program Studi Sistem Informasi LPKIA, Staf Pendukung di UPT Metrologi Legal Kota Bandung, dan Multimedia & IT Support di UPT Balai Dinas Industri Kota Bandung.</p>
-                </article>
-                <article class="project-card reveal">
-                    <h3>Keahlian</h3>
-                    <div class="project-tech">
-                        <span>Flutter</span>
-                        <span>Laravel</span>
-                        <span>PHP</span>
-                        <span>JavaScript</span>
-                        <span>Vue.js</span>
-                        <span>Nuxt.js</span>
-                        <span>MySQL</span>
-                        <span>PostgreSQL</span>
-                        <span>Python</span>
-                        <span>Git</span>
-                        <span>Figma</span>
-                        <span>UML</span>
-                    </div>
-                </article>
-            </div>
-            <div class="view-more">
-                <p>CV lengkap tersedia dalam halaman terpisah.</p>
-                <a href="cv.html" class="github-link"><i class="fas fa-file-alt"></i> Lihat CV Lengkap</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section class="projects" id="projects">
-        <div class="container">
-            <h2 class="section-title reveal">Featured Projects</h2>
-            <p class="section-subtitle">A collection of my recent web development work</p>
-            <div class="projects-grid">
-                <!-- Project 1: RT-RW -->
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-building"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ariqn28/RT-RW" target="_blank" class="project-link" title="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <h3>RT-RW Management System</h3>
-                    <p>Sistem manajemen lingkungan untuk administrasi RT/RW. Mengelola data warga, rapat, dan kegiatan warga dengan fitur lengkap.</p>
-                    <div class="project-tech">
-                        <span>PHP</span>
-                        <span>Laravel</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-
-                <!-- Project 2: Marketplace App -->
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-shopping-cart"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ariqn28/markeplace-app" target="_blank" class="project-link" title="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <h3>Marketplace App</h3>
-                    <p>Aplikasi marketplace lengkap yang dibangun dengan Laravel dan Blade engine untuk pengalaman jual beli yang mulus.</p>
-                    <div class="project-tech">
-                        <span>Blade</span>
-                        <span>Laravel</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-
-                <!-- Project 3: Pengajuan SPBU -->
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-gas-pump"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ariqn28/Pengajuan_spbu" target="_blank" class="project-link" title="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://github.com/ariqn28/Pengajuan_spbu#readme" target="_blank" class="project-link" title="Live Demo">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <h3>Pengajuan SPBU</h3>
-                    <p>Aplikasi pengajuan SPBU berbasis Laravel untuk user dan admin, termasuk upload dokumen, manajemen status, dan persetujuan pengajuan.</p>
-                    <div class="project-tech">
-                        <span>PHP</span>
-                        <span>Laravel</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-
-                <!-- Project 4: MBG Smart Delivery -->
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-truck"></i>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ariqn28/MBG" target="_blank" class="project-link" title="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <h3>MBG Smart Delivery</h3>
-                    <p>Aplikasi sistem manajemen logistik dan pengiriman makanan untuk Badan Gizi Nasional, dengan dashboard multi-role, tracking pengiriman, dan laporan real-time.</p>
-                    <div class="project-tech">
-                        <span>Flutter</span>
-                        <span>Riverpod</span>
-                        <span>Dio</span>
-                        <span>Freezed</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS SECTION -->
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <h2 class="section-title reveal">Client Feedback</h2>
-            <p class="section-subtitle">Apa yang mereka katakan tentang bekerja sama dengan saya</p>
-            
-            <div class="testimonials-grid">
-                <!-- Testimonial 1 -->
-                <div class="testimonial-card reveal">
-                    <div class="quote-icon">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="testimonial-text">“Ariq sangat profesional dalam mengembangkan sistem RT-RW kami. Hasilnya sangat rapi, mudah digunakan, dan dia sangat responsif terhadap masukan kami.”</p>
-                    <div class="testimonial-author">
-                        <div class="author-info">
-                            <h4>Bapak Ahmad</h4>
-                            <p>Ketua RW 05 Bandung</p>
-                        </div>
-                        <span class="testimonial-email">ahmad.rw05@email.com</span>
-                    </div>
-                </div>
-
-                <!-- Testimonial 2 -->
-                <div class="testimonial-card reveal">
-                    <div class="quote-icon">
-                        <i class="fas fa-quote-left"></i>
-                    </div>
-                    <p class="testimonial-text">“Kemampuannya dalam Laravel dan Vue.js benar-benar membantu mempercepat project marketplace kami. Sangat direkomendasikan untuk pengembangan web kompleks.”</p>
-                    <div class="testimonial-author">
-                        <div class="author-info">
-                            <h4>Sarah Wijaya</h4>
-                            <p>Product Manager</p>
-                        </div>
-                        <span class="testimonial-email">sarah.wijaya@example.com</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-title reveal">Get In Touch</h2>
-            <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly hello</p>
-            <div class="contact-content">
-                <div class="contact-info reveal">
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <h4>Email</h4>
-                            <p><a href="mailto:ariqnaufalsyachroni57@gmail.com" style="color: var(--accent); text-decoration: none;">ariqnaufalsyachroni57@gmail.com</a></p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fas fa-phone"></i></div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>085723708820</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Bandung, Indonesia</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form id="contactForm" class="contact-form reveal">
-                    <h3 style="color: var(--primary); margin-bottom: 0.25rem;">Leave a Comment</h3>
-                    <p style="color: var(--text-light); margin-bottom: 1rem;">Tinggalkan pesan atau pertanyaan untuk saya.</p>
-                    <div class="form-group contact-label-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required>
-                    </div>
-                    <div class="form-group contact-label-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-                    </div>
-                    <div class="form-group contact-label-group">
-                        <label for="message">Comment</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Write your comment here..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
-                </form>
-            </div>
-
-            <!-- Social Links -->
-            <div class="social-links">
-                <h3>Connect With Me</h3>
-                <div class="social-icons">
-                    <a href="https://github.com/ariqn28" target="_blank" rel="noopener noreferrer" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ariq-naufal-syachroni-671b892b8" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/riqqyourbae" target="_blank" rel="noopener noreferrer" title="Facebook">
-                        <i class="fab fa-facebook"></i>
-                    </a>
-                    <a href="https://www.instagram.com/riqqfals_" target="_blank" rel="noopener noreferrer" title="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="mailto:ariqnaufalsyachroni57@gmail.com" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
     </main>
-    
+
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
@@ -565,4 +685,5 @@
 
     <script src="script.js?v=1.34" defer></script>
 </body>
+
 </html>
